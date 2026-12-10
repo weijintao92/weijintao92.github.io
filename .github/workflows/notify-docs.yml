@@ -1,0 +1,20 @@
+
+name: Notify Docs Repository
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Notify docs repository
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.DOCS_REPO_DISPATCH_TOKEN }}
+          repository: weijintao92/weijintao92.github.io
+          event-type: vuepress-source-updated
