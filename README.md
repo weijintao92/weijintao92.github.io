@@ -3,7 +3,7 @@
 // 该语法表示使用当前页面标题自动生成侧边栏
 sidebar: auto
 
-https://weijintao.gitee.io/vuepress-wjt
+https://weijintao92.github.io/
 
 npm init --y
 
