@@ -1,0 +1,30 @@
+{
+  "name": "notes",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "set NODE_OPTIONS=--openssl-legacy-provider & vuepress dev docs",
+    "build": "set NODE_OPTIONS=--openssl-legacy-provider & vuepress build docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/weijintao92/weijintao92.github.io"
+  },
+  "keywords": ["wjt"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/weijintao92/weijintao92.github.io/issues"
+  },
+  "homepage": "https://weijintao92.github.io/",
+  "devDependencies": {
+    "vuepress": "1.7.1"
+  },
+  "dependencies": {
+    "@vssue/api-github-v4": "1.4.0",
+    "@vssue/vuepress-plugin-vssue": "1.4.6"
+  }
+}
